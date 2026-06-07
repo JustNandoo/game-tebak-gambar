@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-label="Rumah">
+  <rect width="560" height="360" rx="36" fill="#f3f8fb"/>
+  <path d="M123 176 280 58l157 118v137H123V176Z" fill="#f7c66b"/>
+  <path d="M92 185 280 43l188 142" fill="none" stroke="#ef6f5e" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M223 313v-86c0-14 11-25 25-25h64c14 0 25 11 25 25v86H223Z" fill="#172033"/>
+  <path d="M149 210h55v55h-55zM356 210h55v55h-55z" fill="#d7f0ee"/>
+  <path d="M149 238h55M177 210v55M356 238h55M384 210v55" stroke="#12847f" stroke-width="8"/>
+  <path d="M112 313h336" stroke="#0b615e" stroke-width="18" stroke-linecap="round"/>
+</svg>

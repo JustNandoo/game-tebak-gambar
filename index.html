@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Game Tebak Gambar Suara</title>
+    <link rel="stylesheet" href="static/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-board" aria-label="Game tebak gambar">
+        <aside class="score-panel">
+          <div>
+            <p class="eyebrow">Tebak Gambar</p>
+            <h1>Suara Jadi Jawaban</h1>
+          </div>
+
+          <div class="score-grid" aria-label="Ringkasan skor">
+            <div class="score-card">
+              <span class="score-label">TRUE</span>
+              <strong id="trueCount">0</strong>
+            </div>
+            <div class="score-card">
+              <span class="score-label">FALSE</span>
+              <strong id="falseCount">0</strong>
+            </div>
+            <div class="score-card wide">
+              <span class="score-label">POINT</span>
+              <strong id="pointCount">0/5</strong>
+            </div>
+          </div>
+
+          <ol class="round-list" id="roundList" aria-label="Daftar soal"></ol>
+        </aside>
+
+        <section class="question-panel">
+          <header class="topbar">
+            <div>
+              <span class="pill" id="questionNumber">Soal 1 dari 5</span>
+              <h2 id="questionTitle">Ucapkan nama gambar</h2>
+            </div>
+            <button class="icon-button" id="resetButton" type="button" title="Ulangi permainan" aria-label="Ulangi permainan">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 12a8 8 0 1 1-2.34-5.66"></path>
+                <path d="M20 4v6h-6"></path>
+              </svg>
+            </button>
+          </header>
+
+          <div class="image-stage">
+            <img id="questionImage" alt="Gambar soal" src="static/img/mobil.svg">
+          </div>
+
+          <div class="answer-panel">
+            <div>
+              <span class="answer-label">Ucapan terdeteksi</span>
+              <p id="spokenText">Belum ada jawaban</p>
+            </div>
+            <div class="status-badge waiting" id="answerStatus">MENUNGGU</div>
+          </div>
+
+          <div class="controls">
+            <button class="mic-button" id="micButton" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v5a3 3 0 0 0 3 3Z"></path>
+                <path d="M19 11a7 7 0 0 1-14 0"></path>
+                <path d="M12 18v3"></path>
+                <path d="M8 21h8"></path>
+              </svg>
+              <span>Jawab dengan Suara</span>
+            </button>
+
+            <div class="fallback" id="fallbackBox" hidden>
+              <input id="textAnswer" type="text" autocomplete="off" placeholder="Ketik jawaban">
+              <button id="submitText" type="button">Cek</button>
+            </div>
+          </div>
+
+          <section class="result-panel" id="resultPanel" hidden>
+            <p class="eyebrow">Hasil Akhir</p>
+            <h2 id="finalScore">0 dari 5 benar</h2>
+            <p id="finalDetail">TRUE 0, FALSE 0</p>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script src="static/app.js"></script>
+  </body>
+</html>
